@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Response sheet</title>
+    <style>
+      h1{
+        background-color:black;
+        color:white;
+        text-align:center;
+        font-size:50px;
+        font-family:'Times New Roman', Times, serif;
+        font-weight:300;
+      }
+      .main{
+        
+        margin:auto;
+        max-width:1200;
+      }
+      
+      .response{
+       
+        padding:5px;
+        border:5px;
+        background-color:black;
+      }
+      .Question{
+        font-weight:bold;
+        margin-bottom:10px;
+        color:white;
+      }
+      .Response1{
+        color:white;
+        margin-bottom:0px;
+      }
+   
+
+/* Tablet (401px to 768px) */
+@media screen and (min-width: 401px) and (max-width: 768px) {
+  .response {
+    font-size: 16px;
+    background: blue;
+  }
+  h1{
+    background:blueviolet;
+  }
+}
+
+/* Desktop (769px and up) */
+@media screen and (min-width: 769px) and(max-width:900px){
+  .response {
+    font-size: 18px;
+    background: green;
+  }
+  h1{
+    background:whitesmoke;
+  }
+}
+/* phone*/
+@media screen and (min-width:100px) and (max:500px){
+    .response{
+        background: bisque;
+    }
+    h1{
+        background: greenyellow;
+    }
+}
+@media all{
+    .response{
+    background:chocolate;
+    }
+    .h1{
+        background:darkkhaki;
+    }
+}
+
+@media speech{
+    h1{speak:always;}
+}
+
+      
+    </style>
+</head>
+<body>
+    <h1>EXAM RESPONSE</h1>
+    <div class="main">
+        <div class="response">
+            <div class="Question">    Q1.Full form of Html?</div>
+            <br>
+            <div class="Response1">Response:Hyper Text markup language</div>
+        </div>
+        <br>
+        
+        <div class="response">
+            <div class="Question">Q2.what is the captial of France?</div>
+            
+            <div class="Response1">Response:Paris</div>
+        </div>
+        <br>
+
+        <div class="response">
+            <div class="Question">Q3.Solve 5*6?</div>
+            
+            <div class="Response1">Response:30</div>
+        </div>
+        <br>
+        <div class="response">
+            <div class="Question">Q4.who is the Prime minister of India?</div>
+            
+            <div class="Response1">Response:Modi</div>
+        </div>
+        <br>
+        <div class="response">
+            <div class="Question">Q5.who wrote Hamlet?</div>
+            
+            <div class="Response1">Response:William Shakesphere</div>
+        </div>
+        <br>
+    </div>
+    
+</body>
+</html>

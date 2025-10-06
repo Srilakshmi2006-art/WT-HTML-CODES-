@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        span{
+          background-color: aqua;
+        }
+        canvas{
+            border: 2px solid black;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h1><span>Canvas</span></h1>
+    <canvas id="myCanvas" width="400px" height="400px"></canvas>
+    <script>
+        var canvas = document.getElementById("myCanvas");
+        var c = canvas.getContext("2d");
+        c.fillStyle="red";
+        c.fillRect(100,100,100,100);
+        c.beginPath();
+        c.lineTo(50,300);
+        c.lineTo(300,100);
+        c.strokeStyle="blue";
+        c.stroke();
+        c.beginPath();
+        c.arc(95,50,40,0,2*Math.PI);
+        c.strokeStyle = "green";
+        c.stroke();
+        c.font = "30px Arial";
+        c.fillStyle = "blue";
+        c.fillText("DS",10,50);
+        c.font = "30px Arial";
+        c.strokeStyle = "gray";
+        c.strokeText("PK",10,90);
+    </script>
+</body>
+</html>
